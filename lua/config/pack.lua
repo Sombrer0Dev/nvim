@@ -3,6 +3,9 @@ vim.pack.add({
   "https://github.com/nvim-lua/plenary.nvim",
   "https://github.com/nvim-neotest/nvim-nio",
 
+  -- theme
+  "https://github.com/echasnovski/mini.nvim",
+
   -- completion
   "https://github.com/saghen/blink.lib",
   { src = "https://github.com/saghen/blink.cmp", version = vim.version.range("1.*") },

@@ -3,6 +3,7 @@ require("config.pack")
 require("config.lsp")
 require("config.keymaps")
 
+require("plugins.colorscheme")
 require("plugins.blink")
 require("plugins.conform")
 require("plugins.dap")

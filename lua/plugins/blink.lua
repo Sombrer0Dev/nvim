@@ -47,4 +47,6 @@ require("blink.cmp").setup({
 })
 
 require("blink.indent").setup()
+
+require("blink.pairs").download():pwait(60000)
 require("blink.pairs").setup()
