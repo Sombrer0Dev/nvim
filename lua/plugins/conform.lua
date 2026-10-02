@@ -11,6 +11,12 @@ require("conform").setup({
   },
 })
 
+require("lint").linters_by_ft = {
+  python = { "pylint" },
+}
+
 vim.keymap.set("n", "<leader>F", function()
-  require("conform").format({ async = true, lsp_fallback = true })
-end, { desc = "Format buffer" })
+  require("conform").format({ async = true, lsp_fallback = true }, function()
+    require("lint").try_lint()
+  end)
+end, { desc = "Format + lint buffer" })

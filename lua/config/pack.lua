@@ -14,8 +14,9 @@ vim.pack.add({
   "https://github.com/mikavilpas/blink-ripgrep.nvim",
   "https://github.com/Kaiser-Yang/blink-cmp-git",
 
-  -- formatting
+  -- formatting / linting
   "https://github.com/stevearc/conform.nvim",
+  "https://github.com/mfussenegger/nvim-lint",
 
   -- lsp
   "https://github.com/neovim/nvim-lspconfig",
