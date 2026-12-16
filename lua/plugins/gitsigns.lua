@@ -1,5 +1,12 @@
 local gitsigns = require("gitsigns")
-gitsigns.setup()
+gitsigns.setup({
+  current_line_blame = true,
+  current_line_blame_opts = {
+    virt_text = true,
+    virt_text_pos = "eol",
+    delay = 300,
+  },
+})
 
 local map = vim.keymap.set
 map("n", "]g", function()
